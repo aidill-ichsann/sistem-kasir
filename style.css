@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+}
+
+.container {
+  height: 100dvh;
+  display: flex;
+}
+.menu-container {
+  height: 100%;
+  width: 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding-top: 50px;
+}
+.menu-container i {
+  display: inline-block;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+}
+.menu-container i:hover,
+.menu-container i:active {
+  background-color: rgba(0, 0, 0, 0.116);
+}
+/* list */
+.list-container {
+  height: 100%;
+  width: 70%;
+  background-color: rgba(137, 135, 139, 0.253);
+  padding: 20px;
+}
+.search-box {
+  display: flex;
+  width: max-content;
+    align-items: center;
+  gap: 20px;
+}
+.search-box input {
+  width: 400px;
+  height: 35px;
+  padding: 5px 10px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.616);
+}
+.profile-box {
+  display: flex;
+  width: 150px;
+  align-items: center;
+  gap: 10px;
+  background-color: rgba(158, 154, 154, 0.24);
+  padding: 10px;
+  border-radius: 10px;
+}
+.image {
+  width: 50px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.116);
+  /* overflow: hidden; */
+}
+.info-cashier {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  font-weight: 200;
+  color: rgba(0, 0, 0, 0.377);
+}
+.nama {
+  color: black;
+  font-size: 14px;
+  font-weight: 400;
+}
+/* kategori */
+.kategori-container {
+  width: 100%;
+  margin-top: 20px;
+}
+.kategori {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  height: max-content;
+  gap: 20px;
+}
+.card-kategori {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+  background-color: rgba(255, 255, 255, 0.616);
+  width: max-content;
+  padding: 5px;
+  border-radius: 10px;
+    cursor: pointer;
+}
+.card-kategori:hover {
+    border: 1px solid brown;
+    color: #000;
+}
+.card-kategori:hover .nama-kategori {
+    font-weight: 500;
+    color: #000;
+}
+.nama-kategori {
+  font-weight: 200;
+  color: rgba(0, 0, 0, 0.377);
+}
+
+.card-kategori img {
+  width: 50px;
+}
+
+/* menu */
+.menu-kontainer{
+    margin-top: 40px;
+    display: flex;
+}
+.list-menu{
+    display: flex;
+    gap: 20px;
+}
+.menu-kontainer img{
+    width: 90px;
+}
+.card-menu{
+    background-color: rgba(255, 255, 255, 0.616);
+width: max-content;
+padding: 5px;
+}
+.add-bill{
+    background-color: rgba(255, 0, 0, 0.76);
+    padding: 5px;
+    border-radius: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+/* bills */
+.bill-container{
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  width: 20%;
+  gap: 20px;
+}
+.card-bill{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
+.card-bill img{
+  width: 50px;
+}
