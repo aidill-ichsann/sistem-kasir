@@ -9,6 +9,7 @@
 .container {
   height: 100dvh;
   display: flex;
+  background-color: #e7ecef;
 }
 .menu-container {
   height: 100%;
@@ -34,13 +35,14 @@
 .list-container {
   height: 100%;
   width: 70%;
-  background-color: rgba(137, 135, 139, 0.253);
+  background-color: #a3cef19d;
+  border-radius: 10px;
   padding: 20px;
 }
 .search-box {
   display: flex;
   width: max-content;
-    align-items: center;
+  align-items: center;
   gap: 20px;
 }
 .search-box input {
@@ -96,19 +98,19 @@
   flex-direction: column;
   gap: 10px;
   margin-top: 20px;
-  background-color: rgba(255, 255, 255, 0.616);
+  background-color: #f1faee;
   width: max-content;
   padding: 5px;
   border-radius: 10px;
-    cursor: pointer;
+  cursor: pointer;
 }
 .card-kategori:hover {
-    border: 1px solid brown;
-    color: #000;
+  /* border: 1px solid brown; */
+  color: #000;
 }
 .card-kategori:hover .nama-kategori {
-    font-weight: 500;
-    color: #000;
+  font-weight: 500;
+  color: #000;
 }
 .nama-kategori {
   font-weight: 200;
@@ -120,43 +122,110 @@
 }
 
 /* menu */
-.menu-kontainer{
-    margin-top: 40px;
-    display: flex;
-}
-.list-menu{
-    display: flex;
-    gap: 20px;
-}
-.menu-kontainer img{
-    width: 90px;
-}
-.card-menu{
-    background-color: rgba(255, 255, 255, 0.616);
-width: max-content;
-padding: 5px;
-}
-.add-bill{
-    background-color: rgba(255, 0, 0, 0.76);
-    padding: 5px;
-    border-radius: 5px;
-    margin-top: 10px;
-    cursor: pointer;
-}
-/* bills */
-.bill-container{
+.menu-kontainer {
+  margin-top: 40px;
   display: flex;
-  flex-direction: column;
-  padding: 20px;
-  width: 20%;
+}
+.list-menu {
+  display: flex;
   gap: 20px;
 }
-.card-bill{
+.menu-kontainer img {
+  width: 90px;
+}
+.card-menu {
+  background-color: #f1faee;
+  border-radius: 10px;
+  width: max-content;
+  padding: 10px;
+}
+.porsi{
+    color: rgba(0, 0, 0, 0.623);
+    font-size: 12px;
+}
+.add-bill {
+  background-color: rgba(255, 0, 0, 0.76);
+  padding: 5px;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+/* bills */
+.bill-container {
+  display: flex;
+  margin: 10px auto;
+  flex-direction: column;
+  background-color: #f1faee;
+  border-radius: 20px;
+  height: 90dvh;
+  padding: 20px;
+  width: 20%;
+  gap: 10px;
+}
+.card-bill {
   display: flex;
   justify-content: space-around;
+    background-color: #e7ecef;
   align-items: center;
   width: 100%;
+  padding: 5px 0;
+  border-radius: 10px;
 }
-.card-bill img{
+.card-bill img {
   width: 50px;
+}
+.quantity {
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  gap: 10px;
+  font-size: 12px;
+}
+
+.minus,
+.plus {
+  width: 18px;
+  height: 18px;
+  border: none;
+  background-color: rgba(0, 128, 0, 0.651);
+  border-radius: 5px;
+  cursor: pointer;
+  color: #fff;
+  transition: background-color 0.2s;
+}
+
+.minus:hover,
+.plus:hover {
+  background-color: #ddd;
+}
+
+.number {
+  width: 10px;
+  text-align: center;
+}
+/* jumlah harga */
+.jumlah-harga{
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: rgba(0, 0, 0, 0.623);
+}
+.subtotal , .discoun ,.tax , .total{
+  display: flex;
+  justify-content: space-between;
+}
+.total{
+  color: #000;
+  margin-top: 20px;
+  font-weight: 700;
+  border-top: 1px solid rgba(0, 0, 0, 0.623);
+  padding-top: 20px;
+}
+.buy{
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: green;
+  cursor: pointer;
 }
